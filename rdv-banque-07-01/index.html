@@ -8,50 +8,56 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="RDV banque · jeudi 7 janvier">
 <meta property="og:description" content="10h00 – 11h00. Touche pour l&#39;ajouter à ton agenda.">
-<meta property="og:image" content="https://directionogapur-cyber.github.io/rdv/rdv-banque-07-01/apercu.png">
+<meta property="og:image" content="https://directionogapur-cyber.github.io/rdv/rdv-banque-07-01/apercu.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:url" content="https://directionogapur-cyber.github.io/rdv/rdv-banque-07-01/">
-<meta name="theme-color" content="#123d7a">
+<meta name="theme-color" content="#0a1f5c">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,600..800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--cour:#123d7a;--cour2:#1b4f97;--ligne:rgba(255,255,255,.55);--balle:#e3f54a;--blanc:#fff;--doux:rgba(255,255,255,.78)}
+:root{--nuit:#050b1e;--or:#f6c266;--ligne:rgba(255,255,255,.28);--blanc:#fff;--doux:rgba(255,255,255,.8)}
 *{box-sizing:border-box;min-width:0}
-html,body{height:100%}
-body{margin:0;background:var(--cour);color:var(--blanc);font:16px/1.5 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
-.page{min-height:100%;display:flex;flex-direction:column;justify-content:center;padding:28px 20px calc(28px + env(safe-area-inset-bottom));max-width:520px;margin:0 auto;position:relative}
-.terrain{position:fixed;inset:0;z-index:0;pointer-events:none;background:linear-gradient(160deg,var(--cour2),var(--cour) 60%)}
-.terrain svg{width:100%;height:100%}
-.carte{position:relative;z-index:1}
-.balle{width:64px;height:64px;margin-bottom:18px}
-h1{font-family:Archivo,system-ui,sans-serif;font-stretch:80%;font-weight:800;font-size:clamp(54px,17vw,84px);line-height:.95;margin:0 0 14px;letter-spacing:-.5px}
-.quand{font-family:Archivo,system-ui,sans-serif;font-stretch:90%;font-weight:700;font-size:clamp(26px,7.4vw,34px);line-height:1.1;margin:0}
-.heures{font-size:22px;font-weight:600;color:var(--balle);margin:6px 0 22px}
-.lieu{display:block;color:var(--blanc);text-decoration:none;border-top:1px solid var(--ligne);border-bottom:1px solid var(--ligne);padding:14px 0;margin-bottom:14px}
-.lieu b{display:block;font-size:19px;font-weight:600}
+html{height:100%;background:var(--nuit)}
+body{margin:0;min-height:100%;color:var(--blanc);font:16px/1.5 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+.fond{position:fixed;top:0;left:0;width:100%;height:100vh;height:100lvh;z-index:0;pointer-events:none;background:var(--nuit)}
+.fond img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 0}
+.fond::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,11,30,0) 24%,rgba(5,11,30,.55) 44%,rgba(5,11,30,.82) 72%,rgba(5,11,30,.9))}
+.page{position:relative;z-index:1;max-width:520px;margin:0 auto;padding:clamp(170px,31vh,300px) 22px calc(28px + env(safe-area-inset-bottom))}
+h1{font-family:Archivo,system-ui,sans-serif;font-stretch:80%;font-weight:800;font-size:clamp(46px,13.6vw,72px);line-height:.98;margin:0 0 12px;letter-spacing:-.5px;text-wrap:balance;overflow-wrap:break-word;text-shadow:0 2px 24px rgba(5,11,30,.55)}
+.quand{font-family:Archivo,system-ui,sans-serif;font-stretch:90%;font-weight:700;font-size:clamp(25px,7vw,32px);line-height:1.1;margin:0}
+.heures{font-size:22px;font-weight:600;color:var(--or);margin:4px 0 24px}
+.lieu{display:block;color:var(--blanc);text-decoration:none;border-top:1px solid var(--ligne);border-bottom:1px solid var(--ligne);padding:12px 0;margin-bottom:12px}
+.lieu b{display:block;font-size:18px;font-weight:600}
 .lieu span{color:var(--doux)}
-.details{color:var(--doux);margin:0 0 26px}
+.details{color:var(--doux);margin:0 0 20px}
+.details:empty{margin:0 0 8px}
 .boutons{display:grid;gap:12px}
 a.btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:56px;border-radius:16px;font-weight:600;font-size:17px;text-decoration:none;padding:12px 18px}
 a.btn svg{width:22px;height:22px;flex:none}
-.principal{background:var(--balle);color:#10264a}
-.second{background:rgba(255,255,255,.12);color:var(--blanc);border:1px solid rgba(255,255,255,.28)}
+.principal{background:var(--or);color:#0b1737}
+.second{background:rgba(255,255,255,.1);color:var(--blanc);border:1px solid var(--ligne)}
 .aide{font-size:14px;color:var(--doux);text-align:center;margin:2px 0 4px}
 [hidden]{display:none!important}
 .lienbtn{font:inherit;color:var(--blanc);background:none;border:0;padding:0;text-decoration:underline;cursor:pointer}
-.petit{display:block;text-align:center;color:var(--doux);font-size:14px;margin-top:16px}
 .itin{display:block;text-align:center;color:var(--blanc);font-weight:500;margin-top:18px}
-.de{margin-top:26px;font-size:13px;color:var(--doux);text-align:center}
-a:focus-visible{outline:3px solid var(--balle);outline-offset:3px}
+.de{margin:22px 0 0;font-size:13px;color:var(--doux);text-align:center}
+a:focus-visible,button:focus-visible{outline:3px solid var(--or);outline-offset:3px}
+@media (min-aspect-ratio:1/1){
+.fond img{object-position:100% 30%}
+.fond::after{background:linear-gradient(90deg,rgba(5,11,30,.8),rgba(5,11,30,.45) 45%,rgba(5,11,30,0) 75%)}
+.page{margin:0;padding:clamp(28px,12vh,140px) 22px 28px;margin-left:clamp(0px,7vw,140px);max-width:480px}
+}
 </style>
 </head>
 <body>
-<div class="terrain" aria-hidden="true"></div>
+<picture class="fond" aria-hidden="true">
+<source media="(min-aspect-ratio:1/1)" srcset="../fonds/general-paysage.jpg">
+<img src="../fonds/general-portrait.jpg" alt="">
+</picture>
 <main class="page">
 <div class="carte">
-<svg class="balle" viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="10" width="52" height="48" rx="10" fill="#e3f54a"/><path d="M6 24h52M20 4v12M44 4v12" stroke="#123d7a" stroke-width="5" stroke-linecap="round"/></svg>
 <h1>RDV banque</h1>
 <p class="quand">Jeudi 7 janvier</p>
 <p class="heures">10h00 – 11h00</p>
@@ -86,7 +92,7 @@ a:focus-visible{outline:3px solid var(--balle);outline-offset:3px}
   };
   if (ios && (chrome || safari)) {
     apple.href = ics;
-    aide.textContent = chrome ? "Chrome te demande de continuer, puis t'affiche l'événement : touche « Ajouter »." : "Ton iPhone t'affiche l'événement : touche « Ajouter ».";
+    aide.textContent = chrome ? "Chrome te demande de continuer, puis t'affiche l'événement : touche « Ajouter »." : "Ton iPhone t'affiche l'événement : touche « Ajouter ».";
     aide.hidden = false;
     if (chrome) { $('versafari').href = 'x-safari-' + page + '#ajouter'; $('safari').hidden = false; }
     const viaSafari = location.hash === '#ajouter';
@@ -95,7 +101,7 @@ a:focus-visible{outline:3px solid var(--balle);outline-offset:3px}
     if (auto || viaSafari) setTimeout(() => { location.href = ics; }, viaSafari ? 600 : 900);
   } else if (ios) {
     apple.href = 'x-safari-' + page + '#ajouter';
-    aide.textContent = "Safari s'ouvre et t'affiche l'événement : touche « Ajouter ».";
+    aide.textContent = "Safari s'ouvre et t'affiche l'événement : touche « Ajouter ».";
     aide.hidden = false;
     apple.addEventListener('click', () => {
       setTimeout(() => { if (document.visibilityState === 'visible') $('secours').hidden = false; }, 2500);
